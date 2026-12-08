@@ -1,0 +1,12 @@
+[
+  {"question": "What is the maximum operating temperature?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "What supply voltage range is supported?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "How is the device calibrated?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "Which communication interfaces are available?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "What tightening torque is required for the mounting bolts?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "What does the overcurrent error code mean?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "How often is maintenance required?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "Which safety standards does the product comply with?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "How do I reset the system to factory settings?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1},
+  {"question": "What are the storage conditions?", "expected_source": "REPLACE_ME.pdf", "expected_page": 1}
+]

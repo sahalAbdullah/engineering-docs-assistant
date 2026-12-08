@@ -1,0 +1,8 @@
+.env
+chroma_db/
+data/*.pdf
+data/*.PDF
+
+.venv/
+__pycache__/
+*.pyc
