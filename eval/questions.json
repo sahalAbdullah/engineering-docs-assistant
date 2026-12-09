@@ -18,5 +18,12 @@
   {"question": "Which SPI ports on the STM32F401 are the quickest, and how fast are they compared with the rest?", "expected_source": "stm32f401_datasheet.pdf", "expected_page": 30, "expected_keywords": ["SPI1", "SPI4", "42", "21"], "answerable": true},
   {"question": "What is the largest LoRaWAN payload at spreading factor 12?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
   {"question": "How do I set the replication factor of a Kafka topic?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
-  {"question": "How many hours does the Oticon More battery last on one charge?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false}
+  {"question": "How many hours does the Oticon More battery last on one charge?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "What is the maximum CPU clock speed of the STM32F411?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "Which features of the Oticon Intent use its 4D sensor?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "What did MQTT version 3.1.1 change in the CONNECT packet compared with 3.1?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "What is the maximum data rate of Bluetooth Classic EDR at 3 Mbps mode in real throughput for hearing aids?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "How long does an Oticon More hearing aid take to fully recharge?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "Which LE Audio codec settings does Apple's iPhone use for Auracast by default?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false},
+  {"question": "How much flash memory does the STM32F407 have?", "expected_source": null, "expected_page": null, "expected_keywords": [], "answerable": false}
 ]

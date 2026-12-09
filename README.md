@@ -68,7 +68,7 @@ Each run overwrites `eval/results.json` (details) and `eval/results.md` (summary
 
 ## How it is evaluated
 
-The test set has 20 questions. 17 can be answered from one known page of the documents. The other 3 are not covered by any document, to test whether the assistant admits it.
+The test set has 27 questions. 17 can be answered from one known page of the documents. The other 10 are not covered by any document, 7 of them are close to a document's topic but not answered by it, to test whether the assistant admits it.
 
 **Does it find the right page?** (17 answerable questions)
 
@@ -79,11 +79,30 @@ The test set has 20 questions. 17 can be answered from one known page of the doc
 **Does it give the right answer?**
 
 - **Answer accuracy:** how often the answer contains all the expected keywords, such as a number or a term (17 answerable questions).
-- **"I don't know" accuracy:** how often the assistant says "I don't know" when it should (3 unanswerable questions).
+- **"I don't know" accuracy:** how often the assistant says "I don't know" when it should (10 unanswerable questions).
 
 **How fast is it?** Average latency is reported for retrieval alone and for the whole answer.
 
-Limits: keyword matching is a simple check that can reject a correct answer worded differently, or accept a wrong one that happens to contain the keywords. Some documents overlap, and only the one expected page counts as a hit. With 20 questions, small differences in scores mean little. Page numbers count from the first page of the PDF, so they can differ from the printed ones.
+Limits: keyword matching is a simple check that can reject a correct answer worded differently, or accept a wrong one that happens to contain the keywords. Some documents overlap, and only the one expected page counts as a hit. With 27 questions, small differences in scores mean little. Page numbers count from the first page of the PDF, so they can differ from the printed ones.
+
+## Results
+
+Run on 2026-12-09 with 27 questions, k = 4 and openai/gpt-oss-120b on Groq.
+
+| Metric | Result |
+| --- | --- |
+| Hit@4 (right page in top 4) | 82% (14 of 17) |
+| Source hit@4 (right file in top 4) | 100% (17 of 17) |
+| MRR | 0.56 |
+| Answer accuracy | 65% (11 of 17) |
+| "I don't know" accuracy | 10 of 10 |
+| Average retrieval latency | 0.026 s |
+| Average answer latency | 2.7 s |
+
+- All 10 out-of-scope questions were answered "I don't know", including 7 near misses that are close to a document's topic but not answered by it.
+- Of the 6 wrong answers, 2 happened because the right page was not retrieved. In the other 4 the right page was retrieved but the answer did not contain all expected keywords, so some may be correct answers worded differently.
+- LLM answers vary slightly between runs, so answer accuracy can move by a question or two.
+- Per-question details are in `eval/results.md` and `eval/results.json`.
 
 ## Design choices
 

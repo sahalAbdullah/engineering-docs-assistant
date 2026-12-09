@@ -1,6 +1,6 @@
 {
   "config": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "k": 4,
     "model": "openai/gpt-oss-120b"
   },
@@ -8,10 +8,10 @@
     "hit_rate": 0.8235294117647058,
     "source_hit_rate": 1.0,
     "mrr": 0.5588235294117648,
-    "answer_accuracy": 0.7058823529411765,
+    "answer_accuracy": 0.6470588235294118,
     "dont_know_accuracy": 1.0,
-    "avg_retrieval_seconds": 0.016878287248619016,
-    "avg_answer_seconds": 2.042079475650462,
+    "avg_retrieval_seconds": 0.026237772666111898,
+    "avg_answer_seconds": 2.73530272903601,
     "llm_errors": 0
   },
   "results": [
@@ -48,8 +48,8 @@
       "answer": "The neural network powering Oticon More was trained on **millions of real‑life sound scenes**【oticon_more_audiology.pdf, 1】.",
       "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.019003971996426117,
-      "answer_seconds": 0.9236966620010207
+      "retrieval_seconds": 0.06436010799370706,
+      "answer_seconds": 1.3372890280006686
     },
     {
       "question": "How much finer is MoreSound Amplifier's frequency detail than the older Speech Guard system?",
@@ -84,8 +84,8 @@
       "answer": "I don't know.",
       "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.013360411998291966,
-      "answer_seconds": 0.714367640997807
+      "retrieval_seconds": 0.031999997998354957,
+      "answer_seconds": 0.5514317880006274
     },
     {
       "question": "Which codec does Auracast use, and what quality setting is every broadcaster obliged to offer?",
@@ -117,11 +117,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 1,
-      "answer": "Auracast uses the Low Complexity Communications Codec (LC3), and every Auracast broadcaster must support the **Standard Quality** configuration of that codec【auracast_overview.pdf, 10】【auracast_overview_short.pdf, 11】.",
+      "answer": "Auracast uses the **Low Complexity Communications Codec (LC3)**, and every Auracast broadcaster must support the **Standard Quality** configuration of that codec【auracast_overview.pdf, 10】.",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.01929889700113563,
-      "answer_seconds": 0.6257749340002192
+      "retrieval_seconds": 0.025880350003717467,
+      "answer_seconds": 0.4915179169984185
     },
     {
       "question": "What new guidance came with version 2 of the Auracast overview document?",
@@ -153,11 +153,11 @@
       "hit": false,
       "source_hit": true,
       "rank": null,
-      "answer": "I don't know.",
+      "answer": "I don't know",
       "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.02030398100032471,
-      "answer_seconds": 0.457020953996107
+      "retrieval_seconds": 0.021669053996447474,
+      "answer_seconds": 0.5948536759970011
     },
     {
       "question": "Why is there extra audio delay with a pair of Classic Bluetooth earbuds?",
@@ -189,11 +189,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 3,
-      "answer": "Classic Bluetooth earbuds usually have only one earbud receive the audio stream; the second earbud gets the signal by relaying it over a separate radio. That extra hop adds processing and transmission time, which significantly increases overall latency. [auracast_overview.pdf, 4]",
+      "answer": "Classic Bluetooth earbuds usually have only one earbud receive the audio stream; the second earbud gets the signal by relaying it over a separate radio. That extra hop adds processing and transmission time, which significantly increases the overall latency. [auracast_overview.pdf, 4]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.015117226997972466,
-      "answer_seconds": 0.8732990930002416
+      "retrieval_seconds": 0.035729669994907454,
+      "answer_seconds": 0.8839757069945335
     },
     {
       "question": "What can building installers leave out if ceiling and PA loudspeakers pick up Auracast?",
@@ -225,11 +225,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 3,
-      "answer": "Building installers can omit installing audio cabling for the loudspeakers, since Auracast‑enabled ceiling and PA speakers can receive the broadcast audio wirelessly. [auracast_overview.pdf, 14]",
+      "answer": "Building installers can omit installing audio cabling, since ceiling‑mounted and PA loudspeakers can receive Auracast broadcasts directly. [auracast_overview.pdf, 14]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.023319749998336192,
-      "answer_seconds": 0.6600712420040509
+      "retrieval_seconds": 0.02967170799820451,
+      "answer_seconds": 0.5313216189970262
     },
     {
       "question": "Roughly how many active slaves can one BLE master handle, and how often can it address one?",
@@ -264,8 +264,8 @@
       "answer": "One BLE master can handle on the order of 800 active slaves, and it can address an individual slave roughly every 5 ms. [ble_intro_slides.pdf, 29]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.017279608000535518,
-      "answer_seconds": 0.6129622980006388
+      "retrieval_seconds": 0.031592619998264126,
+      "answer_seconds": 0.6008659219951369
     },
     {
       "question": "How much traffic can a BLE connection carry before its encryption key has to be replaced, and how long would that take flat out?",
@@ -297,11 +297,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 1,
-      "answer": "A BLE link can transmit **up to 239 packets per Long‑Term Key (LTK) in each direction**.  \nEach packet can carry **27 octets of payload**, which works out to a **maximum of about 13.5 TB of data per connection**.  \nAt the highest possible data rate, that amount of traffic would take **roughly 12 years** to exhaust before the key must be refreshed via the Restart Encryption Procedure [ble_intro_slides.pdf, 39].",
+      "answer": "A BLE link can transmit **up to 239 packets per Long‑Term Key (LTK) in each direction**.  \nEach packet can carry **27 octets of payload**, which works out to a **maximum of about 13.5 TB of data per connection**.  \nAt the highest possible data rate, that amount of traffic would take **roughly 12 years** to exhaust, after which the encryption key must be refreshed via the Restart Encryption Procedure [ble_intro_slides.pdf, 39].",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.0160631580001791,
-      "answer_seconds": 1.0411267329982365
+      "retrieval_seconds": 0.027061956003308296,
+      "answer_seconds": 0.9896668729998055
     },
     {
       "question": "Which Bluetooth LE PHY is mandatory for all devices, and what is its symbol rate?",
@@ -333,11 +333,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 1,
-      "answer": "All Bluetooth LE devices must support the **LE 1M PHY**, which operates at a symbol rate of **1 Msym/s**. 【ble_primer.pdf, 14】",
+      "answer": "All Bluetooth LE devices must support the **LE 1M PHY**, which operates at a symbol rate of **1 Msym/s**. [ble_primer.pdf, 14]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.01623572499374859,
-      "answer_seconds": 0.6522201739935554
+      "retrieval_seconds": 0.04421402599837165,
+      "answer_seconds": 0.4678225460011163
     },
     {
       "question": "Why does a BLE advertiser randomise its timing a little, and by how much at most?",
@@ -369,11 +369,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 1,
-      "answer": "The advertiser deliberately adds a small, pseudo‑random offset to each advertising event so that its transmissions are not perfectly periodic; this helps prevent persistent collisions with other nearby advertisers. The random offset (advDelay) is chosen from 0 ms up to 10 ms for each event, so the timing can be perturbed by at most 10 ms【ble_primer.pdf, 27】.",
+      "answer": "The advertiser deliberately adds a small, pseudo‑random offset to each advertising event so that its transmissions are not perfectly periodic; this helps prevent persistent collisions with other nearby advertisers. The random offset (advDelay) is chosen anew for every event and can be anywhere from 0 to 10 ms, so the timing is perturbed by at most 10 ms. [ble_primer.pdf, 27]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.017998525996517856,
-      "answer_seconds": 0.7734135710052215
+      "retrieval_seconds": 0.01697705600236077,
+      "answer_seconds": 0.8057037010003114
     },
     {
       "question": "Which fixed microphone pattern suppresses the most noise when it comes from everywhere, and at what angle does it cancel sound completely?",
@@ -408,8 +408,8 @@
       "answer": "The hyper‑cardioid fixed pattern provides the greatest overall noise reduction for a diffuse (every‑where) noise field, and it places its spatial nulls at roughly 109° from the forward axis, where sound is completely cancelled【deep_learning_hearing_aids.pdf, 5】.",
       "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.016786524996859953,
-      "answer_seconds": 1.2756998410040978
+      "retrieval_seconds": 0.018177452999225352,
+      "answer_seconds": 0.6912048020021757
     },
     {
       "question": "What's wrong with training a hearing aid's noise reduction network on mixes of public speech and noise clips?",
@@ -441,11 +441,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 2,
-      "answer": "Training a hearing‑aid noise‑reduction network on artificially mixed speech‑and‑noise clips is problematic because those mixtures are generally **not ecologically plausible or representative of the everyday acoustic environments that hearing‑aid users encounter**【deep_learning_hearing_aids.pdf, 13】.",
-      "answer_correct": true,
+      "answer": "Training a hearing‑aid noise‑reduction network on artificially mixed speech‑and‑noise clips is problematic because those mixtures are generally **not ecologically plausible and do not represent the everyday acoustic environments that hearing‑aid users encounter**【deep_learning_hearing_aids.pdf, 13】.",
+      "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.015112460998352617,
-      "answer_seconds": 0.9368537519985694
+      "retrieval_seconds": 0.019480939998175018,
+      "answer_seconds": 0.6813932989971363
     },
     {
       "question": "What's the longest keep alive a client can set in MQTT, in hours and minutes?",
@@ -480,8 +480,8 @@
       "answer": "I don't know",
       "answer_correct": false,
       "error": null,
-      "retrieval_seconds": 0.016135394005686976,
-      "answer_seconds": 0.9491834479995305
+      "retrieval_seconds": 0.03364754199719755,
+      "answer_seconds": 1.0589755980035989
     },
     {
       "question": "Which ports should I open in the firewall for plain and encrypted MQTT?",
@@ -516,8 +516,8 @@
       "answer": "Open TCP port 1883 for plain (non‑TLS) MQTT traffic and TCP port 8883 for encrypted (TLS) MQTT traffic【mqtt_v5.pdf, 93】. The TLS‑enabled server should use port 8883 as the IANA‑registered secure‑MQTT service【mqtt_v5.pdf, 111】.",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.013763022994680796,
-      "answer_seconds": 0.791685675001645
+      "retrieval_seconds": 0.01729683300072793,
+      "answer_seconds": 1.1341319359999034
     },
     {
       "question": "Which MQTT QoS level should I pick if messages can't be lost or repeated, and what does it cost me?",
@@ -549,11 +549,11 @@
       "hit": false,
       "source_hit": true,
       "rank": null,
-      "answer": "Use the **“Exactly once”** QoS level (QoS 2), which guarantees that messages are neither lost nor duplicated [ mqtt_v5.pdf, 2 ].  \n\nThe documentation you provided does not state what the cost (e.g., performance overhead, bandwidth, processing) of using this QoS level is. I don't know.",
+      "answer": "Use the “Exactly once” QoS level (QoS 2), which guarantees that a message is neither lost nor delivered more than once [ mqtt_v5.pdf, 2 ].  \n\nThe specification does not state what the cost (e.g., additional bandwidth, latency, or processing overhead) of using QoS 2 is, so that information is not available in the provided context.  \n\nI don't know.",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.01622778100136202,
-      "answer_seconds": 1.6703413159993943
+      "retrieval_seconds": 0.017847645001893397,
+      "answer_seconds": 1.6464883179942262
     },
     {
       "question": "What do I lose on the STM32F401 if I turn off its internal reset circuit?",
@@ -585,11 +585,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 3,
-      "answer": "If the internal reset is turned **OFF**, the device no longer supports several integrated safety and power‑management features:\n\n- The integrated power‑on reset (POR) / power‑down reset (PDR) circuitry is disabled.  \n- The brown‑out reset (BOR) circuitry must be disabled.  \n- The embedded programmable voltage detector (PVD) is disabled.  \n- VBAT functionality is lost; the VBAT pin must be tied to VDD.  \n\nThese effects are described in the datasheet section on internal reset [stm32f401_datasheet.pdf, 21].",
+      "answer": "If the internal reset is turned **OFF**, the device no longer supports several built‑in safety and power‑management features:\n\n* The integrated **power‑on reset (POR) / power‑down reset (PDR)** circuitry is disabled.  \n* The **brown‑out reset (BOR)** circuitry must be disabled.  \n* The **embedded programmable voltage detector (PVD)** is disabled.  \n* **VBAT** functionality is lost; the VBAT pin must be tied to VDD.  \n\nThese losses are described in the datasheet section on internal reset [stm32f401_datasheet.pdf, 21].",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.013639017997775227,
-      "answer_seconds": 4.815725607004424
+      "retrieval_seconds": 0.018922038994787727,
+      "answer_seconds": 7.080896566003503
     },
     {
       "question": "Which SPI ports on the STM32F401 are the quickest, and how fast are they compared with the rest?",
@@ -623,11 +623,11 @@
       "hit": true,
       "source_hit": true,
       "rank": 3,
-      "answer": "The fastest SPI interfaces are **SPI 1 and SPI 4** – they can run at up to **42 Mbit/s** (≈ 42 MHz) in master mode. The other two ports, **SPI 2 and SPI 3**, are slower, limited to **21 Mbit/s**.  \n\n- SPI 1 / SPI 4: ≤ 42 Mbit/s [stm32f401_datasheet.pdf, 30]  \n- SPI 2 / SPI 3: ≤ 21 Mbit/s [stm32f401_datasheet.pdf, 30]  \n\nThus, SPI 1 and SPI 4 are the quickest, offering roughly twice the data rate of SPI 2 and SPI 3.",
+      "answer": "SPI1 and SPI4 are the fastest ports, each capable of up to 42 Mbit/s.  \nSPI2 and SPI3 are slower, limited to up to 21 Mbit/s, i.e., half the maximum rate of SPI1/SPI4.  \n\nSource: [stm32f401_datasheet.pdf, 30]",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.01698914099688409,
-      "answer_seconds": 9.360411109002598
+      "retrieval_seconds": 0.030381035998289008,
+      "answer_seconds": 6.076737225994293
     },
     {
       "question": "What is the largest LoRaWAN payload at spreading factor 12?",
@@ -659,8 +659,8 @@
       "answer": "I don't know",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.014060796005651355,
-      "answer_seconds": 0.2874766000022646
+      "retrieval_seconds": 0.03908056600630516,
+      "answer_seconds": 2.612411483998585
     },
     {
       "question": "How do I set the replication factor of a Kafka topic?",
@@ -692,8 +692,8 @@
       "answer": "I don't know",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.02116781399672618,
-      "answer_seconds": 6.613753530997201
+      "retrieval_seconds": 0.015638183998817112,
+      "answer_seconds": 6.497290236999106
     },
     {
       "question": "How many hours does the Oticon More battery last on one charge?",
@@ -725,8 +725,239 @@
       "answer": "I don't know.",
       "answer_correct": true,
       "error": null,
-      "retrieval_seconds": 0.015702535994932987,
-      "answer_seconds": 6.806505332002416
+      "retrieval_seconds": 0.018729249997704756,
+      "answer_seconds": 6.495739489997504
+    },
+    {
+      "question": "What is the maximum CPU clock speed of the STM32F411?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 79
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 80
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 74
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 76
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.01876322299358435,
+      "answer_seconds": 2.5697901870007627
+    },
+    {
+      "question": "Which features of the Oticon Intent use its 4D sensor?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 6
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 6
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 5
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 5
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.01927647700358648,
+      "answer_seconds": 3.428434847999597
+    },
+    {
+      "question": "What did MQTT version 3.1.1 change in the CONNECT packet compared with 3.1?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "mqtt_v5.pdf",
+          "page": 31
+        },
+        {
+          "source": "mqtt_v5.pdf",
+          "page": 20
+        },
+        {
+          "source": "mqtt_v5.pdf",
+          "page": 49
+        },
+        {
+          "source": "mqtt_v5.pdf",
+          "page": 32
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know.",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.02031194399751257,
+      "answer_seconds": 7.7616932000019005
+    },
+    {
+      "question": "What is the maximum data rate of Bluetooth Classic EDR at 3 Mbps mode in real throughput for hearing aids?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "ble_primer.pdf",
+          "page": 7
+        },
+        {
+          "source": "ble_primer.pdf",
+          "page": 7
+        },
+        {
+          "source": "ble_intro_slides.pdf",
+          "page": 106
+        },
+        {
+          "source": "ble_primer.pdf",
+          "page": 14
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.022036105001461692,
+      "answer_seconds": 0.8468953419942409
+    },
+    {
+      "question": "How long does an Oticon More hearing aid take to fully recharge?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 3
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 6
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 7
+        },
+        {
+          "source": "oticon_more_audiology.pdf",
+          "page": 7
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.014916788997652475,
+      "answer_seconds": 8.794036901999789
+    },
+    {
+      "question": "Which LE Audio codec settings does Apple's iPhone use for Auracast by default?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "auracast_overview.pdf",
+          "page": 10
+        },
+        {
+          "source": "auracast_overview_short.pdf",
+          "page": 11
+        },
+        {
+          "source": "auracast_overview.pdf",
+          "page": 10
+        },
+        {
+          "source": "auracast_overview_short.pdf",
+          "page": 11
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.022783696003898513,
+      "answer_seconds": 1.479044938001607
+    },
+    {
+      "question": "How much flash memory does the STM32F407 have?",
+      "expected_source": null,
+      "expected_page": null,
+      "expected_keywords": [],
+      "answerable": false,
+      "retrieved": [
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 9
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 10
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 11
+        },
+        {
+          "source": "stm32f401_datasheet.pdf",
+          "page": 86
+        }
+      ],
+      "hit": null,
+      "source_hit": null,
+      "rank": null,
+      "answer": "I don't know",
+      "answer_correct": true,
+      "error": null,
+      "retrieval_seconds": 0.031973594006558415,
+      "answer_seconds": 7.743560533999698
     }
   ]
 }
